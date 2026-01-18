@@ -1,0 +1,8 @@
+# Allow PDF files to be downloaded
+<FilesMatch "\.pdf$">
+    Header set Content-Type "application/pdf"
+    Header set Content-Disposition "attachment"
+</FilesMatch>
+
+# Allow access to PDF files
+Options +Indexes
